@@ -6,7 +6,7 @@
   "scripts": {
     "client": "npm run dev --prefix client",
     "server": "npm start --prefix backend",
-    "dev": "concurrently \"npm run server\" \"npm run client\""
+    "dev": "node init && concurrently \"npm run server\" \"npm run client\""
   },
   "author": "",
   "license": "ISC",
